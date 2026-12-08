@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and link to the canonical page."
+type: dataset
+title: "US Bank Email Readiness Index, 2026-Q4"
+abstract: "Email security setup (MX, SPF, DMARC, with DKIM reported) of FDIC-insured US banks, read from public DNS and graded A to F. One row per bank for the 1,000 largest by total assets, plus aggregates by asset band and by state for every FDIC-insured bank with a website."
+authors:
+  - name: "ROI Maximizer"
+    website: "https://roimaxi.com"
+version: "2026-Q4"
+date-released: "2026-11-04"
+license: CC-BY-4.0
+url: "https://roimaxi.com/research/bank-email-readiness-index"
+repository: "https://github.com/muhalaa/us-bank-email-readiness-index"
+keywords:
+  - banking
+  - email security
+  - DMARC
+  - SPF
+  - FDIC
+  - open data

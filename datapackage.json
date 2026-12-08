@@ -1,0 +1,530 @@
+{
+  "profile": "data-package",
+  "name": "us-bank-email-readiness-index",
+  "title": "US Bank Email Readiness Index, 2026-Q4",
+  "version": "2026-Q4",
+  "created": "2026-12-08",
+  "homepage": "https://roimaxi.com/research/bank-email-readiness-index",
+  "description": "Email security setup (MX, SPF, DMARC, with DKIM reported) of FDIC-insured US banks, read from public DNS and graded A to F. By ROI Maximizer. Canonical page: https://roimaxi.com/research/bank-email-readiness-index",
+  "keywords": [
+    "dataset",
+    "banking",
+    "email-security",
+    "dmarc",
+    "spf",
+    "fdic",
+    "open-data"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "ROI Maximizer",
+      "path": "https://roimaxi.com",
+      "role": "publisher"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FDIC BankFind Suite API",
+      "path": "https://api.fdic.gov/banks/institutions"
+    },
+    {
+      "title": "Public DNS records via DNS-over-HTTPS (Cloudflare, Google fallback)"
+    }
+  ],
+  "resources": [
+    {
+      "name": "bank-email-readiness-index",
+      "path": "data/bank-email-readiness-index.csv",
+      "title": "Bank Email Readiness Index 2026-Q4: the 1,000 largest banks",
+      "description": "One row per bank, records read 2026-11-04.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 232113,
+      "hash": "sha256:69f28e068f60d917605c1f8a51323b5a83a3a5792858c99db336483876335667",
+      "schema": {
+        "fields": [
+          {
+            "name": "edition",
+            "type": "string",
+            "description": "Edition, 2026-Q4"
+          },
+          {
+            "name": "rank_by_assets",
+            "type": "integer",
+            "description": "Rank by total assets among the 1,000 banks (1 = largest)"
+          },
+          {
+            "name": "bank",
+            "type": "string",
+            "description": "Institution name as filed with the FDIC",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "fdic_cert",
+            "type": "integer",
+            "description": "FDIC certificate number"
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "Head-office city"
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "Head-office state or territory, two-letter code"
+          },
+          {
+            "name": "total_assets_usd_thousands",
+            "type": "integer",
+            "description": "Total assets reported to the FDIC, thousands of USD"
+          },
+          {
+            "name": "domain",
+            "type": "string",
+            "description": "Registrable domain checked, from the FDIC web address"
+          },
+          {
+            "name": "grade",
+            "type": "string",
+            "description": "A to F; empty when not graded",
+            "constraints": {
+              "enum": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "F",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "mx_state",
+            "type": "string",
+            "description": "pass or fail"
+          },
+          {
+            "name": "spf_state",
+            "type": "string",
+            "description": "pass, warn or fail"
+          },
+          {
+            "name": "dmarc_state",
+            "type": "string",
+            "description": "pass, warn or fail"
+          },
+          {
+            "name": "mx_provider",
+            "type": "string",
+            "description": "Inbound provider inferred from MX host names"
+          },
+          {
+            "name": "spf_lookups",
+            "type": "integer",
+            "description": "Estimated SPF DNS lookups"
+          },
+          {
+            "name": "spf_all",
+            "type": "string",
+            "description": "SPF ending: -all, ~all, ?all, or empty"
+          },
+          {
+            "name": "spf_over_limit",
+            "type": "string",
+            "description": "yes when estimated lookups exceed 10"
+          },
+          {
+            "name": "dmarc_policy",
+            "type": "string",
+            "description": "reject, quarantine, none, missing or invalid"
+          },
+          {
+            "name": "dmarc_pct",
+            "type": "integer",
+            "description": "DMARC pct= when set; empty means 100"
+          },
+          {
+            "name": "dmarc_rua",
+            "type": "string",
+            "description": "yes when rua= is set"
+          },
+          {
+            "name": "dkim_selectors_found",
+            "type": "string",
+            "description": "Space-separated common selectors with a DKIM key"
+          },
+          {
+            "name": "checked",
+            "type": "date",
+            "description": "Date the records were read"
+          },
+          {
+            "name": "page",
+            "type": "string",
+            "description": "The bank's page on roimaxi.com"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "sources": [
+        {
+          "title": "FDIC BankFind Suite API",
+          "path": "https://api.fdic.gov/banks/institutions"
+        },
+        {
+          "title": "Public DNS records via DNS-over-HTTPS (Cloudflare, Google fallback)"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "title": "Creative Commons Attribution 4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    },
+    {
+      "name": "bank-email-readiness-by-size",
+      "path": "data/bank-email-readiness-by-size.csv",
+      "title": "By asset band: every FDIC-insured bank with a website",
+      "description": "Aggregates for 4,136 banks, records read 2026-11-09. No bank named. Shares are of graded banks.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1371,
+      "hash": "sha256:9a281fc8fbcead99c9271f42b9dd03c1d4154eb7d0570de4157945263e6252ea",
+      "schema": {
+        "fields": [
+          {
+            "name": "census_date",
+            "type": "date"
+          },
+          {
+            "name": "checked",
+            "type": "date"
+          },
+          {
+            "name": "size_band",
+            "type": "string"
+          },
+          {
+            "name": "banks",
+            "type": "integer"
+          },
+          {
+            "name": "graded",
+            "type": "integer"
+          },
+          {
+            "name": "not_graded",
+            "type": "integer"
+          },
+          {
+            "name": "grade_a",
+            "type": "integer"
+          },
+          {
+            "name": "grade_b",
+            "type": "integer"
+          },
+          {
+            "name": "grade_c",
+            "type": "integer"
+          },
+          {
+            "name": "grade_d",
+            "type": "integer"
+          },
+          {
+            "name": "grade_f",
+            "type": "integer"
+          },
+          {
+            "name": "grade_a_pct",
+            "type": "number"
+          },
+          {
+            "name": "grade_d_or_f_pct",
+            "type": "number"
+          },
+          {
+            "name": "dmarc_reject",
+            "type": "integer"
+          },
+          {
+            "name": "dmarc_quarantine",
+            "type": "integer"
+          },
+          {
+            "name": "dmarc_none",
+            "type": "integer"
+          },
+          {
+            "name": "dmarc_missing",
+            "type": "integer"
+          },
+          {
+            "name": "dmarc_reject_pct",
+            "type": "number"
+          },
+          {
+            "name": "dmarc_enforcing_pct",
+            "type": "number"
+          },
+          {
+            "name": "spf_missing",
+            "type": "integer"
+          },
+          {
+            "name": "spf_over_limit",
+            "type": "integer"
+          },
+          {
+            "name": "dkim_found_pct",
+            "type": "number"
+          },
+          {
+            "name": "mx_microsoft",
+            "type": "integer"
+          },
+          {
+            "name": "mx_google",
+            "type": "integer"
+          },
+          {
+            "name": "mx_proofpoint",
+            "type": "integer"
+          },
+          {
+            "name": "mx_mimecast",
+            "type": "integer"
+          },
+          {
+            "name": "mx_barracuda",
+            "type": "integer"
+          },
+          {
+            "name": "mx_cisco",
+            "type": "integer"
+          },
+          {
+            "name": "mx_self",
+            "type": "integer"
+          },
+          {
+            "name": "mx_other",
+            "type": "integer"
+          },
+          {
+            "name": "mx_none",
+            "type": "integer"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "sources": [
+        {
+          "title": "FDIC BankFind Suite API",
+          "path": "https://api.fdic.gov/banks/institutions"
+        },
+        {
+          "title": "Public DNS records via DNS-over-HTTPS (Cloudflare, Google fallback)"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "title": "Creative Commons Attribution 4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    },
+    {
+      "name": "bank-email-readiness-by-state",
+      "path": "data/bank-email-readiness-by-state.csv",
+      "title": "By head-office state: every FDIC-insured bank with a website",
+      "description": "Aggregates for 4,136 banks, records read 2026-11-09. No bank named. Shares are of graded banks.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 4924,
+      "hash": "sha256:476267ecea4fc3a00def9411ece3c7e6a0721cabbcfc8b8abca25e0e1029102a",
+      "schema": {
+        "fields": [
+          {
+            "name": "census_date",
+            "type": "date"
+          },
+          {
+            "name": "checked",
+            "type": "date"
+          },
+          {
+            "name": "state",
+            "type": "string"
+          },
+          {
+            "name": "state_name",
+            "type": "string"
+          },
+          {
+            "name": "banks",
+            "type": "integer"
+          },
+          {
+            "name": "graded",
+            "type": "integer"
+          },
+          {
+            "name": "not_graded",
+            "type": "integer"
+          },
+          {
+            "name": "dmarc_reject",
+            "type": "integer"
+          },
+          {
+            "name": "dmarc_not_enforcing",
+            "type": "integer"
+          },
+          {
+            "name": "dmarc_not_enforcing_pct",
+            "type": "number"
+          },
+          {
+            "name": "dmarc_missing",
+            "type": "integer"
+          },
+          {
+            "name": "grade_d_or_f",
+            "type": "integer"
+          },
+          {
+            "name": "grade_d_or_f_pct",
+            "type": "number"
+          },
+          {
+            "name": "under_1bn_banks",
+            "type": "integer"
+          },
+          {
+            "name": "under_1bn_graded",
+            "type": "integer"
+          },
+          {
+            "name": "under_1bn_dmarc_not_enforcing",
+            "type": "integer"
+          },
+          {
+            "name": "under_1bn_dmarc_not_enforcing_pct",
+            "type": "number"
+          },
+          {
+            "name": "under_1bn_dmarc_missing",
+            "type": "integer"
+          },
+          {
+            "name": "fewer_than_20_graded",
+            "type": "string"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "sources": [
+        {
+          "title": "FDIC BankFind Suite API",
+          "path": "https://api.fdic.gov/banks/institutions"
+        },
+        {
+          "title": "Public DNS records via DNS-over-HTTPS (Cloudflare, Google fallback)"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "title": "Creative Commons Attribution 4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    },
+    {
+      "name": "fintech-email-security-benchmark-2026",
+      "path": "data/fintech-email-security-benchmark-2026.csv",
+      "title": "Fintech email security benchmark 2026 (sister study)",
+      "description": "Aggregates for 478 ranked fintech and financial-services domains, checked 2026-10-30. Canonical page: https://roimaxi.com/blog/fintech-email-security-benchmark-2026",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 41406,
+      "hash": "sha256:391fe10e4662d396a5e4a5fd6b4b6384efd17a30599f0b37b9ba2ec5522ad409",
+      "schema": {
+        "fields": [
+          {
+            "name": "scope",
+            "type": "string"
+          },
+          {
+            "name": "group",
+            "type": "string"
+          },
+          {
+            "name": "n",
+            "type": "integer"
+          },
+          {
+            "name": "measure",
+            "type": "string"
+          },
+          {
+            "name": "measure_label",
+            "type": "string"
+          },
+          {
+            "name": "count",
+            "type": "integer"
+          },
+          {
+            "name": "percent",
+            "type": "number"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "sources": [
+        {
+          "title": "Public DNS records via DNS-over-HTTPS"
+        },
+        {
+          "title": "Fintech email security benchmark 2026",
+          "path": "https://roimaxi.com/blog/fintech-email-security-benchmark-2026"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "title": "Creative Commons Attribution 4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    }
+  ]
+}

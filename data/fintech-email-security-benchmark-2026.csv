@@ -1,0 +1,477 @@
+scope,group,n,measure,measure_label,count,percent
+overall,All companies,478,mx,MX record published,478,100
+overall,All companies,478,spfPresent,SPF record published,478,100
+overall,All companies,478,spfSingle,Exactly one SPF record,478,100
+overall,All companies,478,spfMultiple,More than one SPF record (invalid),0,0
+overall,All companies,478,spfHardFail,SPF ends in -all (hard fail),250,52.3
+overall,All companies,478,spfSoftFail,SPF ends in ~all (soft fail),224,46.9
+overall,All companies,478,spfWeakEnding,SPF ends in ?all or +all or has no all,4,0.8
+overall,All companies,478,spfOverLimit,SPF over 10 DNS lookups (estimate),23,4.8
+overall,All companies,478,spfPass,SPF passes the email setup checker,452,94.6
+overall,All companies,478,dmarcPresent,DMARC record published,466,97.5
+overall,All companies,478,dmarcReject,DMARC p=reject,223,46.7
+overall,All companies,478,dmarcQuarantine,DMARC p=quarantine,176,36.8
+overall,All companies,478,dmarcNone,DMARC p=none,67,14
+overall,All companies,478,dmarcInvalid,DMARC invalid (several records or no p=),0,0
+overall,All companies,478,dmarcEnforcing,DMARC enforcing (p=quarantine or p=reject),399,83.5
+overall,All companies,478,dmarcFull,DMARC enforcing in full (pct=100 and no sp=none),368,77
+overall,All companies,478,dmarcPartial,DMARC enforcing in part (pct below 100 or sp=none),31,6.5
+overall,All companies,478,dmarcRua,DMARC aggregate reports requested (rua=),435,91
+overall,All companies,478,notEnforcing,"DMARC not enforcing (no record, p=none or invalid)",79,16.5
+overall,All companies,478,dkimFound,DKIM key found at one of 10 common selectors (lower bound),461,96.4
+overall,All companies,478,dkimWeak,DKIM key under 1024 bits,3,0.6
+overall,All companies,478,bimi,BIMI record published,132,27.6
+overall,All companies,478,bimiVmc,BIMI record with a mark certificate (a=),110,23
+overall,All companies,478,mtaSts,MTA-STS record published,40,8.4
+overall,All companies,478,mtaStsEnforce,MTA-STS policy mode=enforce,19,4
+overall,All companies,478,tlsRpt,TLS-RPT record published,44,9.2
+overall,All companies,478,google,Mail handled by Google (MX),268,56.1
+overall,All companies,478,microsoft,Mail handled by Microsoft (MX),124,25.9
+overall,All companies,478,gatewayMx,Mail through a security gateway (Proofpoint or Mimecast MX),48,10
+overall,All companies,478,gradeA,Grade A on the email setup checker,346,72.4
+overall,All companies,478,gradeB,Grade B on the email setup checker,116,24.3
+overall,All companies,478,gradeC,Grade C on the email setup checker,4,0.8
+overall,All companies,478,gradeD,Grade D on the email setup checker,12,2.5
+overall,All companies,478,gradeF,Grade F on the email setup checker,0,0
+segment,Payments,131,mx,MX record published,131,100
+segment,Payments,131,spfPresent,SPF record published,131,100
+segment,Payments,131,spfSingle,Exactly one SPF record,131,100
+segment,Payments,131,spfMultiple,More than one SPF record (invalid),0,0
+segment,Payments,131,spfHardFail,SPF ends in -all (hard fail),67,51.1
+segment,Payments,131,spfSoftFail,SPF ends in ~all (soft fail),63,48.1
+segment,Payments,131,spfWeakEnding,SPF ends in ?all or +all or has no all,1,0.8
+segment,Payments,131,spfOverLimit,SPF over 10 DNS lookups (estimate),8,6.1
+segment,Payments,131,spfPass,SPF passes the email setup checker,122,93.1
+segment,Payments,131,dmarcPresent,DMARC record published,127,96.9
+segment,Payments,131,dmarcReject,DMARC p=reject,54,41.2
+segment,Payments,131,dmarcQuarantine,DMARC p=quarantine,53,40.5
+segment,Payments,131,dmarcNone,DMARC p=none,20,15.3
+segment,Payments,131,dmarcInvalid,DMARC invalid (several records or no p=),0,0
+segment,Payments,131,dmarcEnforcing,DMARC enforcing (p=quarantine or p=reject),107,81.7
+segment,Payments,131,dmarcFull,DMARC enforcing in full (pct=100 and no sp=none),102,77.9
+segment,Payments,131,dmarcPartial,DMARC enforcing in part (pct below 100 or sp=none),5,3.8
+segment,Payments,131,dmarcRua,DMARC aggregate reports requested (rua=),118,90.1
+segment,Payments,131,notEnforcing,"DMARC not enforcing (no record, p=none or invalid)",24,18.3
+segment,Payments,131,dkimFound,DKIM key found at one of 10 common selectors (lower bound),126,96.2
+segment,Payments,131,dkimWeak,DKIM key under 1024 bits,1,0.8
+segment,Payments,131,bimi,BIMI record published,36,27.5
+segment,Payments,131,bimiVmc,BIMI record with a mark certificate (a=),29,22.1
+segment,Payments,131,mtaSts,MTA-STS record published,8,6.1
+segment,Payments,131,mtaStsEnforce,MTA-STS policy mode=enforce,3,2.3
+segment,Payments,131,tlsRpt,TLS-RPT record published,10,7.6
+segment,Payments,131,google,Mail handled by Google (MX),61,46.6
+segment,Payments,131,microsoft,Mail handled by Microsoft (MX),34,26
+segment,Payments,131,gatewayMx,Mail through a security gateway (Proofpoint or Mimecast MX),15,11.5
+segment,Payments,131,gradeA,Grade A on the email setup checker,94,71.8
+segment,Payments,131,gradeB,Grade B on the email setup checker,32,24.4
+segment,Payments,131,gradeC,Grade C on the email setup checker,1,0.8
+segment,Payments,131,gradeD,Grade D on the email setup checker,4,3.1
+segment,Payments,131,gradeF,Grade F on the email setup checker,0,0
+segment,Lending and alternative finance,71,mx,MX record published,71,100
+segment,Lending and alternative finance,71,spfPresent,SPF record published,71,100
+segment,Lending and alternative finance,71,spfSingle,Exactly one SPF record,71,100
+segment,Lending and alternative finance,71,spfMultiple,More than one SPF record (invalid),0,0
+segment,Lending and alternative finance,71,spfHardFail,SPF ends in -all (hard fail),35,49.3
+segment,Lending and alternative finance,71,spfSoftFail,SPF ends in ~all (soft fail),36,50.7
+segment,Lending and alternative finance,71,spfWeakEnding,SPF ends in ?all or +all or has no all,0,0
+segment,Lending and alternative finance,71,spfOverLimit,SPF over 10 DNS lookups (estimate),5,7
+segment,Lending and alternative finance,71,spfPass,SPF passes the email setup checker,65,91.5
+segment,Lending and alternative finance,71,dmarcPresent,DMARC record published,68,95.8
+segment,Lending and alternative finance,71,dmarcReject,DMARC p=reject,28,39.4
+segment,Lending and alternative finance,71,dmarcQuarantine,DMARC p=quarantine,25,35.2
+segment,Lending and alternative finance,71,dmarcNone,DMARC p=none,15,21.1
+segment,Lending and alternative finance,71,dmarcInvalid,DMARC invalid (several records or no p=),0,0
+segment,Lending and alternative finance,71,dmarcEnforcing,DMARC enforcing (p=quarantine or p=reject),53,74.6
+segment,Lending and alternative finance,71,dmarcFull,DMARC enforcing in full (pct=100 and no sp=none),49,69
+segment,Lending and alternative finance,71,dmarcPartial,DMARC enforcing in part (pct below 100 or sp=none),4,5.6
+segment,Lending and alternative finance,71,dmarcRua,DMARC aggregate reports requested (rua=),60,84.5
+segment,Lending and alternative finance,71,notEnforcing,"DMARC not enforcing (no record, p=none or invalid)",18,25.4
+segment,Lending and alternative finance,71,dkimFound,DKIM key found at one of 10 common selectors (lower bound),68,95.8
+segment,Lending and alternative finance,71,dkimWeak,DKIM key under 1024 bits,1,1.4
+segment,Lending and alternative finance,71,bimi,BIMI record published,9,12.7
+segment,Lending and alternative finance,71,bimiVmc,BIMI record with a mark certificate (a=),5,7
+segment,Lending and alternative finance,71,mtaSts,MTA-STS record published,5,7
+segment,Lending and alternative finance,71,mtaStsEnforce,MTA-STS policy mode=enforce,3,4.2
+segment,Lending and alternative finance,71,tlsRpt,TLS-RPT record published,6,8.5
+segment,Lending and alternative finance,71,google,Mail handled by Google (MX),34,47.9
+segment,Lending and alternative finance,71,microsoft,Mail handled by Microsoft (MX),27,38
+segment,Lending and alternative finance,71,gatewayMx,Mail through a security gateway (Proofpoint or Mimecast MX),5,7
+segment,Lending and alternative finance,71,gradeA,Grade A on the email setup checker,45,63.4
+segment,Lending and alternative finance,71,gradeB,Grade B on the email setup checker,21,29.6
+segment,Lending and alternative finance,71,gradeC,Grade C on the email setup checker,2,2.8
+segment,Lending and alternative finance,71,gradeD,Grade D on the email setup checker,3,4.2
+segment,Lending and alternative finance,71,gradeF,Grade F on the email setup checker,0,0
+segment,"Wealth, investing and trading",73,mx,MX record published,73,100
+segment,"Wealth, investing and trading",73,spfPresent,SPF record published,73,100
+segment,"Wealth, investing and trading",73,spfSingle,Exactly one SPF record,73,100
+segment,"Wealth, investing and trading",73,spfMultiple,More than one SPF record (invalid),0,0
+segment,"Wealth, investing and trading",73,spfHardFail,SPF ends in -all (hard fail),41,56.2
+segment,"Wealth, investing and trading",73,spfSoftFail,SPF ends in ~all (soft fail),32,43.8
+segment,"Wealth, investing and trading",73,spfWeakEnding,SPF ends in ?all or +all or has no all,0,0
+segment,"Wealth, investing and trading",73,spfOverLimit,SPF over 10 DNS lookups (estimate),2,2.7
+segment,"Wealth, investing and trading",73,spfPass,SPF passes the email setup checker,71,97.3
+segment,"Wealth, investing and trading",73,dmarcPresent,DMARC record published,72,98.6
+segment,"Wealth, investing and trading",73,dmarcReject,DMARC p=reject,35,47.9
+segment,"Wealth, investing and trading",73,dmarcQuarantine,DMARC p=quarantine,29,39.7
+segment,"Wealth, investing and trading",73,dmarcNone,DMARC p=none,8,11
+segment,"Wealth, investing and trading",73,dmarcInvalid,DMARC invalid (several records or no p=),0,0
+segment,"Wealth, investing and trading",73,dmarcEnforcing,DMARC enforcing (p=quarantine or p=reject),64,87.7
+segment,"Wealth, investing and trading",73,dmarcFull,DMARC enforcing in full (pct=100 and no sp=none),59,80.8
+segment,"Wealth, investing and trading",73,dmarcPartial,DMARC enforcing in part (pct below 100 or sp=none),5,6.8
+segment,"Wealth, investing and trading",73,dmarcRua,DMARC aggregate reports requested (rua=),65,89
+segment,"Wealth, investing and trading",73,notEnforcing,"DMARC not enforcing (no record, p=none or invalid)",9,12.3
+segment,"Wealth, investing and trading",73,dkimFound,DKIM key found at one of 10 common selectors (lower bound),70,95.9
+segment,"Wealth, investing and trading",73,dkimWeak,DKIM key under 1024 bits,1,1.4
+segment,"Wealth, investing and trading",73,bimi,BIMI record published,26,35.6
+segment,"Wealth, investing and trading",73,bimiVmc,BIMI record with a mark certificate (a=),24,32.9
+segment,"Wealth, investing and trading",73,mtaSts,MTA-STS record published,9,12.3
+segment,"Wealth, investing and trading",73,mtaStsEnforce,MTA-STS policy mode=enforce,5,6.8
+segment,"Wealth, investing and trading",73,tlsRpt,TLS-RPT record published,10,13.7
+segment,"Wealth, investing and trading",73,google,Mail handled by Google (MX),45,61.6
+segment,"Wealth, investing and trading",73,microsoft,Mail handled by Microsoft (MX),16,21.9
+segment,"Wealth, investing and trading",73,gatewayMx,Mail through a security gateway (Proofpoint or Mimecast MX),10,13.7
+segment,"Wealth, investing and trading",73,gradeA,Grade A on the email setup checker,57,78.1
+segment,"Wealth, investing and trading",73,gradeB,Grade B on the email setup checker,15,20.5
+segment,"Wealth, investing and trading",73,gradeC,Grade C on the email setup checker,0,0
+segment,"Wealth, investing and trading",73,gradeD,Grade D on the email setup checker,1,1.4
+segment,"Wealth, investing and trading",73,gradeF,Grade F on the email setup checker,0,0
+segment,Insurtech,43,mx,MX record published,43,100
+segment,Insurtech,43,spfPresent,SPF record published,43,100
+segment,Insurtech,43,spfSingle,Exactly one SPF record,43,100
+segment,Insurtech,43,spfMultiple,More than one SPF record (invalid),0,0
+segment,Insurtech,43,spfHardFail,SPF ends in -all (hard fail),24,55.8
+segment,Insurtech,43,spfSoftFail,SPF ends in ~all (soft fail),18,41.9
+segment,Insurtech,43,spfWeakEnding,SPF ends in ?all or +all or has no all,1,2.3
+segment,Insurtech,43,spfOverLimit,SPF over 10 DNS lookups (estimate),3,7
+segment,Insurtech,43,spfPass,SPF passes the email setup checker,40,93
+segment,Insurtech,43,dmarcPresent,DMARC record published,41,95.3
+segment,Insurtech,43,dmarcReject,DMARC p=reject,15,34.9
+segment,Insurtech,43,dmarcQuarantine,DMARC p=quarantine,17,39.5
+segment,Insurtech,43,dmarcNone,DMARC p=none,9,20.9
+segment,Insurtech,43,dmarcInvalid,DMARC invalid (several records or no p=),0,0
+segment,Insurtech,43,dmarcEnforcing,DMARC enforcing (p=quarantine or p=reject),32,74.4
+segment,Insurtech,43,dmarcFull,DMARC enforcing in full (pct=100 and no sp=none),29,67.4
+segment,Insurtech,43,dmarcPartial,DMARC enforcing in part (pct below 100 or sp=none),3,7
+segment,Insurtech,43,dmarcRua,DMARC aggregate reports requested (rua=),39,90.7
+segment,Insurtech,43,notEnforcing,"DMARC not enforcing (no record, p=none or invalid)",11,25.6
+segment,Insurtech,43,dkimFound,DKIM key found at one of 10 common selectors (lower bound),41,95.3
+segment,Insurtech,43,dkimWeak,DKIM key under 1024 bits,0,0
+segment,Insurtech,43,bimi,BIMI record published,7,16.3
+segment,Insurtech,43,bimiVmc,BIMI record with a mark certificate (a=),6,14
+segment,Insurtech,43,mtaSts,MTA-STS record published,4,9.3
+segment,Insurtech,43,mtaStsEnforce,MTA-STS policy mode=enforce,2,4.7
+segment,Insurtech,43,tlsRpt,TLS-RPT record published,5,11.6
+segment,Insurtech,43,google,Mail handled by Google (MX),24,55.8
+segment,Insurtech,43,microsoft,Mail handled by Microsoft (MX),13,30.2
+segment,Insurtech,43,gatewayMx,Mail through a security gateway (Proofpoint or Mimecast MX),3,7
+segment,Insurtech,43,gradeA,Grade A on the email setup checker,26,60.5
+segment,Insurtech,43,gradeB,Grade B on the email setup checker,15,34.9
+segment,Insurtech,43,gradeC,Grade C on the email setup checker,0,0
+segment,Insurtech,43,gradeD,Grade D on the email setup checker,2,4.7
+segment,Insurtech,43,gradeF,Grade F on the email setup checker,0,0
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,mx,MX record published,80,100
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,spfPresent,SPF record published,80,100
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,spfSingle,Exactly one SPF record,80,100
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,spfMultiple,More than one SPF record (invalid),0,0
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,spfHardFail,SPF ends in -all (hard fail),35,43.8
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,spfSoftFail,SPF ends in ~all (soft fail),44,55
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,spfWeakEnding,SPF ends in ?all or +all or has no all,1,1.3
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,spfOverLimit,SPF over 10 DNS lookups (estimate),3,3.8
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,spfPass,SPF passes the email setup checker,77,96.3
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,dmarcPresent,DMARC record published,79,98.8
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,dmarcReject,DMARC p=reject,42,52.5
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,dmarcQuarantine,DMARC p=quarantine,29,36.3
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,dmarcNone,DMARC p=none,8,10
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,dmarcInvalid,DMARC invalid (several records or no p=),0,0
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,dmarcEnforcing,DMARC enforcing (p=quarantine or p=reject),71,88.8
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,dmarcFull,DMARC enforcing in full (pct=100 and no sp=none),60,75
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,dmarcPartial,DMARC enforcing in part (pct below 100 or sp=none),11,13.8
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,dmarcRua,DMARC aggregate reports requested (rua=),75,93.8
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,notEnforcing,"DMARC not enforcing (no record, p=none or invalid)",9,11.3
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,dkimFound,DKIM key found at one of 10 common selectors (lower bound),80,100
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,dkimWeak,DKIM key under 1024 bits,0,0
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,bimi,BIMI record published,20,25
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,bimiVmc,BIMI record with a mark certificate (a=),18,22.5
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,mtaSts,MTA-STS record published,8,10
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,mtaStsEnforce,MTA-STS policy mode=enforce,4,5
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,tlsRpt,TLS-RPT record published,8,10
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,google,Mail handled by Google (MX),46,57.5
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,microsoft,Mail handled by Microsoft (MX),22,27.5
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,gatewayMx,Mail through a security gateway (Proofpoint or Mimecast MX),8,10
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,gradeA,Grade A on the email setup checker,57,71.3
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,gradeB,Grade B on the email setup checker,22,27.5
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,gradeC,Grade C on the email setup checker,0,0
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,gradeD,Grade D on the email setup checker,1,1.3
+segment,"Enterprise fintech (regtech, data, banking infra, finance software)",80,gradeF,Grade F on the email setup checker,0,0
+segment,Digital banks and banking-as-a-service,48,mx,MX record published,48,100
+segment,Digital banks and banking-as-a-service,48,spfPresent,SPF record published,48,100
+segment,Digital banks and banking-as-a-service,48,spfSingle,Exactly one SPF record,48,100
+segment,Digital banks and banking-as-a-service,48,spfMultiple,More than one SPF record (invalid),0,0
+segment,Digital banks and banking-as-a-service,48,spfHardFail,SPF ends in -all (hard fail),24,50
+segment,Digital banks and banking-as-a-service,48,spfSoftFail,SPF ends in ~all (soft fail),23,47.9
+segment,Digital banks and banking-as-a-service,48,spfWeakEnding,SPF ends in ?all or +all or has no all,1,2.1
+segment,Digital banks and banking-as-a-service,48,spfOverLimit,SPF over 10 DNS lookups (estimate),2,4.2
+segment,Digital banks and banking-as-a-service,48,spfPass,SPF passes the email setup checker,45,93.8
+segment,Digital banks and banking-as-a-service,48,dmarcPresent,DMARC record published,47,97.9
+segment,Digital banks and banking-as-a-service,48,dmarcReject,DMARC p=reject,30,62.5
+segment,Digital banks and banking-as-a-service,48,dmarcQuarantine,DMARC p=quarantine,12,25
+segment,Digital banks and banking-as-a-service,48,dmarcNone,DMARC p=none,5,10.4
+segment,Digital banks and banking-as-a-service,48,dmarcInvalid,DMARC invalid (several records or no p=),0,0
+segment,Digital banks and banking-as-a-service,48,dmarcEnforcing,DMARC enforcing (p=quarantine or p=reject),42,87.5
+segment,Digital banks and banking-as-a-service,48,dmarcFull,DMARC enforcing in full (pct=100 and no sp=none),40,83.3
+segment,Digital banks and banking-as-a-service,48,dmarcPartial,DMARC enforcing in part (pct below 100 or sp=none),2,4.2
+segment,Digital banks and banking-as-a-service,48,dmarcRua,DMARC aggregate reports requested (rua=),47,97.9
+segment,Digital banks and banking-as-a-service,48,notEnforcing,"DMARC not enforcing (no record, p=none or invalid)",6,12.5
+segment,Digital banks and banking-as-a-service,48,dkimFound,DKIM key found at one of 10 common selectors (lower bound),45,93.8
+segment,Digital banks and banking-as-a-service,48,dkimWeak,DKIM key under 1024 bits,0,0
+segment,Digital banks and banking-as-a-service,48,bimi,BIMI record published,21,43.8
+segment,Digital banks and banking-as-a-service,48,bimiVmc,BIMI record with a mark certificate (a=),20,41.7
+segment,Digital banks and banking-as-a-service,48,mtaSts,MTA-STS record published,3,6.3
+segment,Digital banks and banking-as-a-service,48,mtaStsEnforce,MTA-STS policy mode=enforce,1,2.1
+segment,Digital banks and banking-as-a-service,48,tlsRpt,TLS-RPT record published,4,8.3
+segment,Digital banks and banking-as-a-service,48,google,Mail handled by Google (MX),32,66.7
+segment,Digital banks and banking-as-a-service,48,microsoft,Mail handled by Microsoft (MX),10,20.8
+segment,Digital banks and banking-as-a-service,48,gatewayMx,Mail through a security gateway (Proofpoint or Mimecast MX),5,10.4
+segment,Digital banks and banking-as-a-service,48,gradeA,Grade A on the email setup checker,38,79.2
+segment,Digital banks and banking-as-a-service,48,gradeB,Grade B on the email setup checker,8,16.7
+segment,Digital banks and banking-as-a-service,48,gradeC,Grade C on the email setup checker,1,2.1
+segment,Digital banks and banking-as-a-service,48,gradeD,Grade D on the email setup checker,1,2.1
+segment,Digital banks and banking-as-a-service,48,gradeF,Grade F on the email setup checker,0,0
+segment,Crypto and digital assets,32,mx,MX record published,32,100
+segment,Crypto and digital assets,32,spfPresent,SPF record published,32,100
+segment,Crypto and digital assets,32,spfSingle,Exactly one SPF record,32,100
+segment,Crypto and digital assets,32,spfMultiple,More than one SPF record (invalid),0,0
+segment,Crypto and digital assets,32,spfHardFail,SPF ends in -all (hard fail),24,75
+segment,Crypto and digital assets,32,spfSoftFail,SPF ends in ~all (soft fail),8,25
+segment,Crypto and digital assets,32,spfWeakEnding,SPF ends in ?all or +all or has no all,0,0
+segment,Crypto and digital assets,32,spfOverLimit,SPF over 10 DNS lookups (estimate),0,0
+segment,Crypto and digital assets,32,spfPass,SPF passes the email setup checker,32,100
+segment,Crypto and digital assets,32,dmarcPresent,DMARC record published,32,100
+segment,Crypto and digital assets,32,dmarcReject,DMARC p=reject,19,59.4
+segment,Crypto and digital assets,32,dmarcQuarantine,DMARC p=quarantine,11,34.4
+segment,Crypto and digital assets,32,dmarcNone,DMARC p=none,2,6.3
+segment,Crypto and digital assets,32,dmarcInvalid,DMARC invalid (several records or no p=),0,0
+segment,Crypto and digital assets,32,dmarcEnforcing,DMARC enforcing (p=quarantine or p=reject),30,93.8
+segment,Crypto and digital assets,32,dmarcFull,DMARC enforcing in full (pct=100 and no sp=none),29,90.6
+segment,Crypto and digital assets,32,dmarcPartial,DMARC enforcing in part (pct below 100 or sp=none),1,3.1
+segment,Crypto and digital assets,32,dmarcRua,DMARC aggregate reports requested (rua=),31,96.9
+segment,Crypto and digital assets,32,notEnforcing,"DMARC not enforcing (no record, p=none or invalid)",2,6.3
+segment,Crypto and digital assets,32,dkimFound,DKIM key found at one of 10 common selectors (lower bound),31,96.9
+segment,Crypto and digital assets,32,dkimWeak,DKIM key under 1024 bits,0,0
+segment,Crypto and digital assets,32,bimi,BIMI record published,13,40.6
+segment,Crypto and digital assets,32,bimiVmc,BIMI record with a mark certificate (a=),8,25
+segment,Crypto and digital assets,32,mtaSts,MTA-STS record published,3,9.4
+segment,Crypto and digital assets,32,mtaStsEnforce,MTA-STS policy mode=enforce,1,3.1
+segment,Crypto and digital assets,32,tlsRpt,TLS-RPT record published,1,3.1
+segment,Crypto and digital assets,32,google,Mail handled by Google (MX),26,81.3
+segment,Crypto and digital assets,32,microsoft,Mail handled by Microsoft (MX),2,6.3
+segment,Crypto and digital assets,32,gatewayMx,Mail through a security gateway (Proofpoint or Mimecast MX),2,6.3
+segment,Crypto and digital assets,32,gradeA,Grade A on the email setup checker,29,90.6
+segment,Crypto and digital assets,32,gradeB,Grade B on the email setup checker,3,9.4
+segment,Crypto and digital assets,32,gradeC,Grade C on the email setup checker,0,0
+segment,Crypto and digital assets,32,gradeD,Grade D on the email setup checker,0,0
+segment,Crypto and digital assets,32,gradeF,Grade F on the email setup checker,0,0
+region,United States,158,mx,MX record published,158,100
+region,United States,158,spfPresent,SPF record published,158,100
+region,United States,158,spfSingle,Exactly one SPF record,158,100
+region,United States,158,spfMultiple,More than one SPF record (invalid),0,0
+region,United States,158,spfHardFail,SPF ends in -all (hard fail),65,41.1
+region,United States,158,spfSoftFail,SPF ends in ~all (soft fail),92,58.2
+region,United States,158,spfWeakEnding,SPF ends in ?all or +all or has no all,1,0.6
+region,United States,158,spfOverLimit,SPF over 10 DNS lookups (estimate),6,3.8
+region,United States,158,spfPass,SPF passes the email setup checker,151,95.6
+region,United States,158,dmarcPresent,DMARC record published,157,99.4
+region,United States,158,dmarcReject,DMARC p=reject,83,52.5
+region,United States,158,dmarcQuarantine,DMARC p=quarantine,54,34.2
+region,United States,158,dmarcNone,DMARC p=none,20,12.7
+region,United States,158,dmarcInvalid,DMARC invalid (several records or no p=),0,0
+region,United States,158,dmarcEnforcing,DMARC enforcing (p=quarantine or p=reject),137,86.7
+region,United States,158,dmarcFull,DMARC enforcing in full (pct=100 and no sp=none),129,81.6
+region,United States,158,dmarcPartial,DMARC enforcing in part (pct below 100 or sp=none),8,5.1
+region,United States,158,dmarcRua,DMARC aggregate reports requested (rua=),151,95.6
+region,United States,158,notEnforcing,"DMARC not enforcing (no record, p=none or invalid)",21,13.3
+region,United States,158,dkimFound,DKIM key found at one of 10 common selectors (lower bound),152,96.2
+region,United States,158,dkimWeak,DKIM key under 1024 bits,0,0
+region,United States,158,bimi,BIMI record published,56,35.4
+region,United States,158,bimiVmc,BIMI record with a mark certificate (a=),45,28.5
+region,United States,158,mtaSts,MTA-STS record published,16,10.1
+region,United States,158,mtaStsEnforce,MTA-STS policy mode=enforce,6,3.8
+region,United States,158,tlsRpt,TLS-RPT record published,15,9.5
+region,United States,158,google,Mail handled by Google (MX),101,63.9
+region,United States,158,microsoft,Mail handled by Microsoft (MX),25,15.8
+region,United States,158,gatewayMx,Mail through a security gateway (Proofpoint or Mimecast MX),24,15.2
+region,United States,158,gradeA,Grade A on the email setup checker,123,77.8
+region,United States,158,gradeB,Grade B on the email setup checker,33,20.9
+region,United States,158,gradeC,Grade C on the email setup checker,1,0.6
+region,United States,158,gradeD,Grade D on the email setup checker,1,0.6
+region,United States,158,gradeF,Grade F on the email setup checker,0,0
+region,United Kingdom,147,mx,MX record published,147,100
+region,United Kingdom,147,spfPresent,SPF record published,147,100
+region,United Kingdom,147,spfSingle,Exactly one SPF record,147,100
+region,United Kingdom,147,spfMultiple,More than one SPF record (invalid),0,0
+region,United Kingdom,147,spfHardFail,SPF ends in -all (hard fail),86,58.5
+region,United Kingdom,147,spfSoftFail,SPF ends in ~all (soft fail),60,40.8
+region,United Kingdom,147,spfWeakEnding,SPF ends in ?all or +all or has no all,1,0.7
+region,United Kingdom,147,spfOverLimit,SPF over 10 DNS lookups (estimate),6,4.1
+region,United Kingdom,147,spfPass,SPF passes the email setup checker,141,95.9
+region,United Kingdom,147,dmarcPresent,DMARC record published,146,99.3
+region,United Kingdom,147,dmarcReject,DMARC p=reject,68,46.3
+region,United Kingdom,147,dmarcQuarantine,DMARC p=quarantine,60,40.8
+region,United Kingdom,147,dmarcNone,DMARC p=none,18,12.2
+region,United Kingdom,147,dmarcInvalid,DMARC invalid (several records or no p=),0,0
+region,United Kingdom,147,dmarcEnforcing,DMARC enforcing (p=quarantine or p=reject),128,87.1
+region,United Kingdom,147,dmarcFull,DMARC enforcing in full (pct=100 and no sp=none),113,76.9
+region,United Kingdom,147,dmarcPartial,DMARC enforcing in part (pct below 100 or sp=none),15,10.2
+region,United Kingdom,147,dmarcRua,DMARC aggregate reports requested (rua=),133,90.5
+region,United Kingdom,147,notEnforcing,"DMARC not enforcing (no record, p=none or invalid)",19,12.9
+region,United Kingdom,147,dkimFound,DKIM key found at one of 10 common selectors (lower bound),142,96.6
+region,United Kingdom,147,dkimWeak,DKIM key under 1024 bits,2,1.4
+region,United Kingdom,147,bimi,BIMI record published,34,23.1
+region,United Kingdom,147,bimiVmc,BIMI record with a mark certificate (a=),30,20.4
+region,United Kingdom,147,mtaSts,MTA-STS record published,14,9.5
+region,United Kingdom,147,mtaStsEnforce,MTA-STS policy mode=enforce,9,6.1
+region,United Kingdom,147,tlsRpt,TLS-RPT record published,16,10.9
+region,United Kingdom,147,google,Mail handled by Google (MX),75,51
+region,United Kingdom,147,microsoft,Mail handled by Microsoft (MX),47,32
+region,United Kingdom,147,gatewayMx,Mail through a security gateway (Proofpoint or Mimecast MX),17,11.6
+region,United Kingdom,147,gradeA,Grade A on the email setup checker,108,73.5
+region,United Kingdom,147,gradeB,Grade B on the email setup checker,37,25.2
+region,United Kingdom,147,gradeC,Grade C on the email setup checker,1,0.7
+region,United Kingdom,147,gradeD,Grade D on the email setup checker,1,0.7
+region,United Kingdom,147,gradeF,Grade F on the email setup checker,0,0
+region,"EU, EEA and Switzerland",42,mx,MX record published,42,100
+region,"EU, EEA and Switzerland",42,spfPresent,SPF record published,42,100
+region,"EU, EEA and Switzerland",42,spfSingle,Exactly one SPF record,42,100
+region,"EU, EEA and Switzerland",42,spfMultiple,More than one SPF record (invalid),0,0
+region,"EU, EEA and Switzerland",42,spfHardFail,SPF ends in -all (hard fail),26,61.9
+region,"EU, EEA and Switzerland",42,spfSoftFail,SPF ends in ~all (soft fail),16,38.1
+region,"EU, EEA and Switzerland",42,spfWeakEnding,SPF ends in ?all or +all or has no all,0,0
+region,"EU, EEA and Switzerland",42,spfOverLimit,SPF over 10 DNS lookups (estimate),2,4.8
+region,"EU, EEA and Switzerland",42,spfPass,SPF passes the email setup checker,40,95.2
+region,"EU, EEA and Switzerland",42,dmarcPresent,DMARC record published,39,92.9
+region,"EU, EEA and Switzerland",42,dmarcReject,DMARC p=reject,19,45.2
+region,"EU, EEA and Switzerland",42,dmarcQuarantine,DMARC p=quarantine,16,38.1
+region,"EU, EEA and Switzerland",42,dmarcNone,DMARC p=none,4,9.5
+region,"EU, EEA and Switzerland",42,dmarcInvalid,DMARC invalid (several records or no p=),0,0
+region,"EU, EEA and Switzerland",42,dmarcEnforcing,DMARC enforcing (p=quarantine or p=reject),35,83.3
+region,"EU, EEA and Switzerland",42,dmarcFull,DMARC enforcing in full (pct=100 and no sp=none),33,78.6
+region,"EU, EEA and Switzerland",42,dmarcPartial,DMARC enforcing in part (pct below 100 or sp=none),2,4.8
+region,"EU, EEA and Switzerland",42,dmarcRua,DMARC aggregate reports requested (rua=),37,88.1
+region,"EU, EEA and Switzerland",42,notEnforcing,"DMARC not enforcing (no record, p=none or invalid)",7,16.7
+region,"EU, EEA and Switzerland",42,dkimFound,DKIM key found at one of 10 common selectors (lower bound),42,100
+region,"EU, EEA and Switzerland",42,dkimWeak,DKIM key under 1024 bits,0,0
+region,"EU, EEA and Switzerland",42,bimi,BIMI record published,14,33.3
+region,"EU, EEA and Switzerland",42,bimiVmc,BIMI record with a mark certificate (a=),14,33.3
+region,"EU, EEA and Switzerland",42,mtaSts,MTA-STS record published,3,7.1
+region,"EU, EEA and Switzerland",42,mtaStsEnforce,MTA-STS policy mode=enforce,2,4.8
+region,"EU, EEA and Switzerland",42,tlsRpt,TLS-RPT record published,4,9.5
+region,"EU, EEA and Switzerland",42,google,Mail handled by Google (MX),24,57.1
+region,"EU, EEA and Switzerland",42,microsoft,Mail handled by Microsoft (MX),13,31
+region,"EU, EEA and Switzerland",42,gatewayMx,Mail through a security gateway (Proofpoint or Mimecast MX),2,4.8
+region,"EU, EEA and Switzerland",42,gradeA,Grade A on the email setup checker,31,73.8
+region,"EU, EEA and Switzerland",42,gradeB,Grade B on the email setup checker,8,19
+region,"EU, EEA and Switzerland",42,gradeC,Grade C on the email setup checker,0,0
+region,"EU, EEA and Switzerland",42,gradeD,Grade D on the email setup checker,3,7.1
+region,"EU, EEA and Switzerland",42,gradeF,Grade F on the email setup checker,0,0
+region,Middle East and North Africa,52,mx,MX record published,52,100
+region,Middle East and North Africa,52,spfPresent,SPF record published,52,100
+region,Middle East and North Africa,52,spfSingle,Exactly one SPF record,52,100
+region,Middle East and North Africa,52,spfMultiple,More than one SPF record (invalid),0,0
+region,Middle East and North Africa,52,spfHardFail,SPF ends in -all (hard fail),36,69.2
+region,Middle East and North Africa,52,spfSoftFail,SPF ends in ~all (soft fail),16,30.8
+region,Middle East and North Africa,52,spfWeakEnding,SPF ends in ?all or +all or has no all,0,0
+region,Middle East and North Africa,52,spfOverLimit,SPF over 10 DNS lookups (estimate),4,7.7
+region,Middle East and North Africa,52,spfPass,SPF passes the email setup checker,48,92.3
+region,Middle East and North Africa,52,dmarcPresent,DMARC record published,49,94.2
+region,Middle East and North Africa,52,dmarcReject,DMARC p=reject,16,30.8
+region,Middle East and North Africa,52,dmarcQuarantine,DMARC p=quarantine,17,32.7
+region,Middle East and North Africa,52,dmarcNone,DMARC p=none,16,30.8
+region,Middle East and North Africa,52,dmarcInvalid,DMARC invalid (several records or no p=),0,0
+region,Middle East and North Africa,52,dmarcEnforcing,DMARC enforcing (p=quarantine or p=reject),33,63.5
+region,Middle East and North Africa,52,dmarcFull,DMARC enforcing in full (pct=100 and no sp=none),30,57.7
+region,Middle East and North Africa,52,dmarcPartial,DMARC enforcing in part (pct below 100 or sp=none),3,5.8
+region,Middle East and North Africa,52,dmarcRua,DMARC aggregate reports requested (rua=),44,84.6
+region,Middle East and North Africa,52,notEnforcing,"DMARC not enforcing (no record, p=none or invalid)",19,36.5
+region,Middle East and North Africa,52,dkimFound,DKIM key found at one of 10 common selectors (lower bound),48,92.3
+region,Middle East and North Africa,52,dkimWeak,DKIM key under 1024 bits,1,1.9
+region,Middle East and North Africa,52,bimi,BIMI record published,5,9.6
+region,Middle East and North Africa,52,bimiVmc,BIMI record with a mark certificate (a=),0,0
+region,Middle East and North Africa,52,mtaSts,MTA-STS record published,3,5.8
+region,Middle East and North Africa,52,mtaStsEnforce,MTA-STS policy mode=enforce,0,0
+region,Middle East and North Africa,52,tlsRpt,TLS-RPT record published,4,7.7
+region,Middle East and North Africa,52,google,Mail handled by Google (MX),19,36.5
+region,Middle East and North Africa,52,microsoft,Mail handled by Microsoft (MX),23,44.2
+region,Middle East and North Africa,52,gatewayMx,Mail through a security gateway (Proofpoint or Mimecast MX),3,5.8
+region,Middle East and North Africa,52,gradeA,Grade A on the email setup checker,27,51.9
+region,Middle East and North Africa,52,gradeB,Grade B on the email setup checker,21,40.4
+region,Middle East and North Africa,52,gradeC,Grade C on the email setup checker,1,1.9
+region,Middle East and North Africa,52,gradeD,Grade D on the email setup checker,3,5.8
+region,Middle East and North Africa,52,gradeF,Grade F on the email setup checker,0,0
+region,Asia-Pacific,50,mx,MX record published,50,100
+region,Asia-Pacific,50,spfPresent,SPF record published,50,100
+region,Asia-Pacific,50,spfSingle,Exactly one SPF record,50,100
+region,Asia-Pacific,50,spfMultiple,More than one SPF record (invalid),0,0
+region,Asia-Pacific,50,spfHardFail,SPF ends in -all (hard fail),23,46
+region,Asia-Pacific,50,spfSoftFail,SPF ends in ~all (soft fail),26,52
+region,Asia-Pacific,50,spfWeakEnding,SPF ends in ?all or +all or has no all,1,2
+region,Asia-Pacific,50,spfOverLimit,SPF over 10 DNS lookups (estimate),5,10
+region,Asia-Pacific,50,spfPass,SPF passes the email setup checker,44,88
+region,Asia-Pacific,50,dmarcPresent,DMARC record published,47,94
+region,Asia-Pacific,50,dmarcReject,DMARC p=reject,21,42
+region,Asia-Pacific,50,dmarcQuarantine,DMARC p=quarantine,21,42
+region,Asia-Pacific,50,dmarcNone,DMARC p=none,5,10
+region,Asia-Pacific,50,dmarcInvalid,DMARC invalid (several records or no p=),0,0
+region,Asia-Pacific,50,dmarcEnforcing,DMARC enforcing (p=quarantine or p=reject),42,84
+region,Asia-Pacific,50,dmarcFull,DMARC enforcing in full (pct=100 and no sp=none),40,80
+region,Asia-Pacific,50,dmarcPartial,DMARC enforcing in part (pct below 100 or sp=none),2,4
+region,Asia-Pacific,50,dmarcRua,DMARC aggregate reports requested (rua=),43,86
+region,Asia-Pacific,50,notEnforcing,"DMARC not enforcing (no record, p=none or invalid)",8,16
+region,Asia-Pacific,50,dkimFound,DKIM key found at one of 10 common selectors (lower bound),48,96
+region,Asia-Pacific,50,dkimWeak,DKIM key under 1024 bits,0,0
+region,Asia-Pacific,50,bimi,BIMI record published,14,28
+region,Asia-Pacific,50,bimiVmc,BIMI record with a mark certificate (a=),12,24
+region,Asia-Pacific,50,mtaSts,MTA-STS record published,3,6
+region,Asia-Pacific,50,mtaStsEnforce,MTA-STS policy mode=enforce,2,4
+region,Asia-Pacific,50,tlsRpt,TLS-RPT record published,3,6
+region,Asia-Pacific,50,google,Mail handled by Google (MX),30,60
+region,Asia-Pacific,50,microsoft,Mail handled by Microsoft (MX),10,20
+region,Asia-Pacific,50,gatewayMx,Mail through a security gateway (Proofpoint or Mimecast MX),1,2
+region,Asia-Pacific,50,gradeA,Grade A on the email setup checker,35,70
+region,Asia-Pacific,50,gradeB,Grade B on the email setup checker,11,22
+region,Asia-Pacific,50,gradeC,Grade C on the email setup checker,1,2
+region,Asia-Pacific,50,gradeD,Grade D on the email setup checker,3,6
+region,Asia-Pacific,50,gradeF,Grade F on the email setup checker,0,0
+region,"Canada, Latin America and Africa",29,mx,MX record published,29,100
+region,"Canada, Latin America and Africa",29,spfPresent,SPF record published,29,100
+region,"Canada, Latin America and Africa",29,spfSingle,Exactly one SPF record,29,100
+region,"Canada, Latin America and Africa",29,spfMultiple,More than one SPF record (invalid),0,0
+region,"Canada, Latin America and Africa",29,spfHardFail,SPF ends in -all (hard fail),14,48.3
+region,"Canada, Latin America and Africa",29,spfSoftFail,SPF ends in ~all (soft fail),14,48.3
+region,"Canada, Latin America and Africa",29,spfWeakEnding,SPF ends in ?all or +all or has no all,1,3.4
+region,"Canada, Latin America and Africa",29,spfOverLimit,SPF over 10 DNS lookups (estimate),0,0
+region,"Canada, Latin America and Africa",29,spfPass,SPF passes the email setup checker,28,96.6
+region,"Canada, Latin America and Africa",29,dmarcPresent,DMARC record published,28,96.6
+region,"Canada, Latin America and Africa",29,dmarcReject,DMARC p=reject,16,55.2
+region,"Canada, Latin America and Africa",29,dmarcQuarantine,DMARC p=quarantine,8,27.6
+region,"Canada, Latin America and Africa",29,dmarcNone,DMARC p=none,4,13.8
+region,"Canada, Latin America and Africa",29,dmarcInvalid,DMARC invalid (several records or no p=),0,0
+region,"Canada, Latin America and Africa",29,dmarcEnforcing,DMARC enforcing (p=quarantine or p=reject),24,82.8
+region,"Canada, Latin America and Africa",29,dmarcFull,DMARC enforcing in full (pct=100 and no sp=none),23,79.3
+region,"Canada, Latin America and Africa",29,dmarcPartial,DMARC enforcing in part (pct below 100 or sp=none),1,3.4
+region,"Canada, Latin America and Africa",29,dmarcRua,DMARC aggregate reports requested (rua=),27,93.1
+region,"Canada, Latin America and Africa",29,notEnforcing,"DMARC not enforcing (no record, p=none or invalid)",5,17.2
+region,"Canada, Latin America and Africa",29,dkimFound,DKIM key found at one of 10 common selectors (lower bound),29,100
+region,"Canada, Latin America and Africa",29,dkimWeak,DKIM key under 1024 bits,0,0
+region,"Canada, Latin America and Africa",29,bimi,BIMI record published,9,31
+region,"Canada, Latin America and Africa",29,bimiVmc,BIMI record with a mark certificate (a=),9,31
+region,"Canada, Latin America and Africa",29,mtaSts,MTA-STS record published,1,3.4
+region,"Canada, Latin America and Africa",29,mtaStsEnforce,MTA-STS policy mode=enforce,0,0
+region,"Canada, Latin America and Africa",29,tlsRpt,TLS-RPT record published,2,6.9
+region,"Canada, Latin America and Africa",29,google,Mail handled by Google (MX),19,65.5
+region,"Canada, Latin America and Africa",29,microsoft,Mail handled by Microsoft (MX),6,20.7
+region,"Canada, Latin America and Africa",29,gatewayMx,Mail through a security gateway (Proofpoint or Mimecast MX),1,3.4
+region,"Canada, Latin America and Africa",29,gradeA,Grade A on the email setup checker,22,75.9
+region,"Canada, Latin America and Africa",29,gradeB,Grade B on the email setup checker,6,20.7
+region,"Canada, Latin America and Africa",29,gradeC,Grade C on the email setup checker,0,0
+region,"Canada, Latin America and Africa",29,gradeD,Grade D on the email setup checker,1,3.4
+region,"Canada, Latin America and Africa",29,gradeF,Grade F on the email setup checker,0,0
