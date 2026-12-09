@@ -9,6 +9,7 @@ The public email records (MX, SPF, DMARC, with DKIM reported) of FDIC-insured US
 - **Published on the canonical page:** 4 November 2026. This repository copy: 8 December 2026
 - **Next edition:** due 2 February 2027
 - **Licence:** CC BY 4.0 (see `LICENSE`)
+- **Sister dataset:** the same checks on every US credit union: https://github.com/muhalaa/us-credit-union-email-readiness-index
 
 Each bank in the index also has its own page on roimaxi.com with the records as published; the link is in the `page` column.
 
